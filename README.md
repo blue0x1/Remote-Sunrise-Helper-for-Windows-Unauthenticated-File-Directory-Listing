@@ -1,2 +1,19 @@
-# Remote-Sunrise-Helper-for-Windows-Unauthenticated-File-Directory-Listing
+# Remote Sunrise Helper for Windows 2026.14 - Unauthenticated File/Directory Listing
 Remote Sunrise Helper for Windows 2026.14 - Unauthenticated File/Directory Listing
+
+```
+# Exploit Title: Remote Sunrise Helper for Windows 2026.14 - Unauthenticated File/Directory Listing
+# Date: 2026-04-20
+# Exploit Author: Chokri Hammedi
+# Software: https://rs.ltd/latest.php?os=win
+# Vendor: https://rs.ltd/
+# Version: 2026.14
+# Tested on: Windows 10 / Windows 11
+```
+
+## Syntax:
+```
+Usage: poc.py <target_ip> [path]
+```
+
+<img width="771" height="884" alt="image" src="https://github.com/user-attachments/assets/64af8772-8dc0-4d28-9d56-3d20e0359d04" />
