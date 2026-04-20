@@ -10,7 +10,11 @@ Remote Sunrise Helper for Windows 2026.14 - Unauthenticated File/Directory Listi
 # Version: 2026.14
 # Tested on: Windows 10 / Windows 11
 ```
-
+# Identification:
+```
+# nmap -p- -T4 <target> --script ssl-cert
+# Look for SSL cert with subject: CN=SecureHTTPServer/O=Evgeny Cherpak/C=US
+```
 ## Syntax:
 ```
 Usage: poc.py <target_ip> [path]
